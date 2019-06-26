@@ -1,0 +1,1 @@
+The new patch for MGCAMB was designed for being easily modified. 
