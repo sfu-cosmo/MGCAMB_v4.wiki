@@ -7,6 +7,9 @@ This page provides the information necessary to add your custom parametrization 
 MGCAMB supports three different parametrization to modify the growth of structure
 
 - mu, gamma parametrization
+<p align="center">
+<img src="src/img/mu_gamma.png" width="350" title="mu gamma parametrization" />
+</p>
 
 - Q,R parametrization
 
