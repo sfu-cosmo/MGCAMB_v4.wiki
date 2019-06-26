@@ -4,13 +4,7 @@ This page provides the information necessary to add your custom parametrization 
 
 
 ## 1. Choose a parametrization to edit.
-MGCAMB supports three different parametrization to modify the growth of structure
+First of all, you need to have at hand your custom parametrization. It should be written in terms of the mu-gamma  , mu-Sigma or Q,R parametrization.
 
-- mu, gamma parametrization
-<p align="center">
-<img src="src/img/mu_gamma.png" width="350" title="mu gamma parametrization" />
-</p>
+## 2. Add the parametrization flags in the ```params_MG.ini``` file. 
 
-- Q,R parametrization
-
-- mu, Sigma parametrization.
